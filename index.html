@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ONG Conecta — Início</title>
+  <meta name="description" content="ONG Conecta — projetos sociais, voluntariado e doações.">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+  <div class="layout-grid">
+
+    <header class="site-header" role="banner">
+      <div class="container navbar" role="navigation" aria-label="Menu principal">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">ON</div>
+          <div>
+            <div class="brand-name" style="font-weight:800">ONG Conecta</div>
+            <div class="text-muted">Transparência • Impacto • Comunidade</div>
+          </div>
+        </div>
+
+        <div class="nav-toggle" aria-hidden="false">
+          <input id="menu-toggle" type="checkbox">
+          <label for="menu-toggle" class="nav-hamburger" aria-hidden="true">☰</label>
+
+          <ul class="nav-menu" role="menubar">
+            <li role="none"><a role="menuitem" href="../html/index.html">Início</a></li>
+            <li class="has-sub" role="none">
+              <a role="menuitem" href="../html/projetos.html">Projetos</a>
+              <div class="submenu" role="menu" aria-label="Submenu projetos">
+                <a role="menuitem" href="#educacao">Educação</a>
+                <a role="menuitem" href="#saude">Saúde</a>
+                <a role="menuitem" href="#ambiente">Ambiente</a>
+              </div>
+            </li>
+            <li role="none"><a role="menuitem" href="../html/cadastro.html">Cadastro</a></li>
+            <li role="none"><a role="menuitem" href="../html/projetos.html" class="btn secondary">Doar</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="content" role="main">
+      <section class="site-hero" aria-labelledby="hero-title">
+        <div class="container">
+          <h1 id="hero-title" class="hero-title">Conectando pessoas a causas que transformam</h1>
+          <p>Participe como voluntário, conheça projetos e apoie financeiramente iniciativas reais em sua comunidade.</p>
+          <div class="mt-2">
+            <a href="../html/projetos.html" class="btn">Ver projetos</a>
+            <a href="../html/cadastro.html" class="btn ghost">Quero ser voluntário</a>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="destaque" class="container mt-3">
+        <h2 id="destaque">Projetos em destaque</h2>
+        <div class="projects-grid mt-2" role="list">
+          <article class="card project-card" role="listitem">
+            <div class="card-body">
+              <h3>Educação Infantil</h3>
+              <span class="badge">Educação</span>
+              <p class="text-muted mt-1">Apoio escolar e atividades recreativas para crianças em situação de vulnerabilidade.</p>
+              <div class="form-actions mt-2">
+                <a href="../html/cadastro.html" class="btn">Voluntariar</a>
+                <button class="btn ghost" onclick="openDonateSim()">Simular Doação</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card" role="listitem">
+            <div class="card-body">
+              <h3>Reflorestamento</h3>
+              <span class="badge">Ambiente</span>
+              <p class="text-muted mt-1">Plantio e recuperação de áreas degradadas com a comunidade local.</p>
+              <div class="form-actions mt-2">
+                <a href="../html/cadastro.html" class="btn">Voluntariar</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card" role="listitem">
+            <img class="card-media" src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=1200&q=80" alt="Saúde Comunitária">
+            <div class="card-body">
+              <h3>Saúde Comunitária</h3>
+              <span class="badge">Saúde</span>
+              <p class="text-muted mt-1">Campanhas de prevenção, vacinação e atendimento básico.</p>
+              <div class="form-actions mt-2">
+                <a href="../html/cadastro.html" class="btn">Participar</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="sidebar" role="complementary" aria-labelledby="sidebar-title">
+      <div class="container p-2">
+        <h3 id="sidebar-title">Como ajudar</h3>
+        <p class="text-muted">Veja formas de doação, campanhas ativas e oportunidades de voluntariado.</p>
+        <div class="mt-2">
+          <a class="btn secondary" href="../html/projetos.html">Ver campanhas</a>
+        </div>
+      </div>
+    </aside>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+        <p class="text-center text-muted">© 2025 ONG Conecta — Transparência e Impacto</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <div id="donate-sim" class="modal-backdrop" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="donate-title">
+      <div class="modal-header">
+        <h3 id="donate-title">Doação (Simulada)</h3>
+        <button class="btn ghost" onclick="closeModal('donate-sim')">Fechar</button>
+      </div>
+      <div class="modal-body">
+        <p>Obrigado por apoiar — esta é uma simulação.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
+
